@@ -6,7 +6,7 @@ function Register() {
   return (
  <div className="card">
      <div  className="card-text">
-      <h2 className=" disagne">Register disagne form</h2>
+      <h2 className=" disagne">Registration form</h2>
       <input
         type="text"
         onChange={(e) => setName(e.target.value)}
